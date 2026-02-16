@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Jangili Sandhya | Portfolio</title>
+
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+
+<style>
+
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(135deg, #1e3c72, #2a5298);
+    color: white;
+    scroll-behavior: smooth;
+}
+
+/* HEADER */
+header {
+    text-align: center;
+    padding: 60px 20px;
+    animation: fadeIn 2s ease-in;
+}
+
+.profile-img {
+    width: 170px;
+    height: 170px;
+    border-radius: 50%;
+    border: 5px solid white;
+    object-fit: cover;
+    margin-bottom: 15px;
+    animation: float 3s infinite ease-in-out;
+}
+
+.resume-btn, .contact-btn {
+    display: inline-block;
+    margin: 10px 8px;
+    padding: 10px 25px;
+    background: #ff9800;
+    color: white;
+    text-decoration: none;
+    border-radius: 30px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.resume-btn:hover, .contact-btn:hover {
+    background: black;
+    color: white;
+}
+
+/* SECTIONS */
+.section {
+    background: rgba(255,255,255,0.95);
+    color: #333;
+    margin: 40px auto;
+    padding: 35px;
+    width: 85%;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+    animation: slideUp 1.5s ease;
+}
+
+.section h2 {
+    color: #2a5298;
+    border-bottom: 3px solid #ff9800;
+    display: inline-block;
+    padding-bottom: 5px;
+}
+
+/* SKILLS */
+.skill {
+    margin: 15px 0;
+}
+
+.skill-bar {
+    height: 10px;
+    background: #ddd;
+    border-radius: 20px;
+}
+
+.skill-level {
+    height: 10px;
+    background: linear-gradient(to right, #ff9800, #ff5722);
+    border-radius: 20px;
+}
+
+/* CONTACT */
+input, textarea {
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+    border-radius: 8px;
+    border: none;
+}
+
+button {
+    padding: 10px 20px;
+    border: none;
+    background: #2a5298;
+    color: white;
+    border-radius: 20px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: black;
+}
+
+/* SOCIAL ICONS */
+.social-icons {
+    text-align: center;
+    margin-top: 20px;
+}
+
+.social-icons a {
+    color: white;
+    font-size: 25px;
+    margin: 10px;
+    transition: 0.3s;
+}
+
+.social-icons a:hover {
+    color: #ff9800;
+}
+
+/* ANIMATIONS */
+@keyframes fadeIn {
+    from {opacity: 0;}
+    to {opacity: 1;}
+}
+
+@keyframes slideUp {
+    from {transform: translateY(50px); opacity: 0;}
+    to {transform: translateY(0); opacity: 1;}
+}
+
+@keyframes float {
+    0% {transform: translateY(0);}
+    50% {transform: translateY(-10px);}
+    100% {transform: translateY(0);}
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    background: black;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+
+<img src="profile.jpeg" class="profile-img">
+
+<h1>JANGILI SANDHYA</h1>
+<p>Hyderabad | jangilisandhya11@gmail.com</p>
+
+<a href="Sandhya_Resume.pdf" download class="resume-btn">Download Resume</a>
+<a href="#contact" class="contact-btn">Hire Me</a>
+
+<div class="social-icons">
+<a href="#"><i class="fab fa-linkedin"></i></a>
+<a href="#"><i class="fab fa-github"></i></a>
+<a href="#"><i class="fab fa-instagram"></i></a>
+</div>
+
+</header>
+
+<div class="section">
+<h2>Career Objective</h2>
+<p>
+Passionate and self-driven Computer Science graduate with strong interest in Cloud Computing,
+Machine Learning, and Web Development. Seeking opportunities to contribute innovative
+solutions while continuously enhancing my technical and professional skills.
+</p>
+</div>
+
+<div class="section">
+<h2>Skills</h2>
+
+<div class="skill">
+<p>HTML & CSS</p>
+<div class="skill-bar"><div class="skill-level" style="width:90%"></div></div>
+</div>
+
+<div class="skill">
+<p>Python</p>
+<div class="skill-bar"><div class="skill-level" style="width:85%"></div></div>
+</div>
+
+<div class="skill">
+<p>Machine Learning</p>
+<div class="skill-bar"><div class="skill-level" style="width:80%"></div></div>
+</div>
+
+<div class="skill">
+<p>AWS Cloud</p>
+<div class="skill-bar"><div class="skill-level" style="width:75%"></div></div>
+</div>
+
+</div>
+
+<div class="section">
+<h2>Projects</h2>
+
+<p><strong>Accident Detection and Notification System Using AWS</strong></p>
+<p>
+Developed an IoT-based accident detection system integrated with AWS cloud services.
+The system detects sudden impacts and automatically sends emergency notifications
+to predefined contacts, improving real-time safety monitoring.
+</p>
+
+<p><strong>Pure CSS Sound Bars Animation</strong></p>
+<p>
+Designed a responsive audio visualizer using only HTML and CSS.
+Demonstrates strong knowledge of animations, keyframes, and modern UI styling techniques.
+</p>
+
+<p><strong>Crop Prediction Using Machine Learning</strong></p>
+<p>
+Built a predictive model using machine learning algorithms to recommend
+suitable crops based on environmental factors like soil, rainfall, and temperature.
+Helps farmers make data-driven agricultural decisions.
+</p>
+
+</div>
+
+<div class="section">
+<h2>Virtual Internships</h2>
+
+<p><strong>Embedded System Developer Virtual Internship (April – June 2024)</strong></p>
+<p>
+Gained hands-on experience in microcontrollers, circuit design,
+and real-time embedded applications development.
+</p>
+
+<p><strong>Android Developer Virtual Internship (July – September 2024)</strong></p>
+<p>
+Developed Android applications focusing on UI design, activity lifecycle,
+and backend integration.
+</p>
+
+<p><strong>Ethical Hacking Virtual Internship (April – June 2025)</strong></p>
+<p>
+Learned penetration testing, network security fundamentals,
+and vulnerability assessment techniques.
+</p>
+
+</div>
+
+<div class="section" id="contact">
+<h2>Contact Me</h2>
+<form>
+<input type="text" placeholder="Your Name">
+<input type="email" placeholder="Your Email">
+<textarea rows="4" placeholder="Your Message"></textarea>
+<button type="submit">Send Message</button>
+</form>
+</div>
+
+<footer>
+© 2026 Jangili Sandhya | Professional Portfolio 💙
+</footer>
+
+</body>
+</html>
